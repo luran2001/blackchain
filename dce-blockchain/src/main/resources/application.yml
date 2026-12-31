@@ -1,0 +1,30 @@
+server:
+    port: 8090
+
+block:
+    ##设定哈希值前difficulty位都是0时,满足计算结果
+    difficulty: 4
+    ##当前节点p2pserver端口号
+    p2pport: 7002
+    ##要连接的节点地址
+    address: ws://192.168.0.104:7001
+
+# 实验配置
+experiment:
+    ##默认节点数量
+    default-node-count: 5
+    ##默认任务数量
+    default-task-count: 20
+    ##任务执行时间间隔(秒)
+    task-execution-interval: 5
+
+# IPFS配置
+ipfs:
+    ##IPFS节点主机地址
+    host: localhost
+    ##IPFS API端口
+    port: 5001
+    ##IPFS API版本
+    api-version: v0
+
+    
